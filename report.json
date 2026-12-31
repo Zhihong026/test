@@ -1,725 +1,744 @@
 {
- "date": "2026-12-29",
- "generatedAt": "12/30 下午10:50",
- "dataDays": 73,
+ "date": "2026-12-30",
+ "generatedAt": "12/31 下午11:00",
+ "dataDays": 74,
  "ready": true,
  "market": {
-  "up": 309,
-  "down": 30,
-  "flat": 8,
-  "breadth": 89,
-  "totalValue": 5001
+  "up": 159,
+  "down": 166,
+  "flat": 19,
+  "breadth": 46.2,
+  "totalValue": 4382
  },
  "focus": [
   {
-   "code": "6902",
-   "name": "GOGOLOOK",
-   "industry": "數位雲端",
-   "close": 161,
-   "pct": 9.9,
-   "value": 6.05,
-   "volRatio": 4.89,
-   "rsi": 74.2,
-   "ma5": 143.6,
-   "ma20": 128.95,
-   "score": 162.6,
-   "why": null
-  },
-  {
-   "code": "4540",
-   "name": "全球傳動",
-   "industry": "電機機械",
-   "close": 75.1,
-   "pct": 4.45,
-   "value": 31.59,
-   "volRatio": 4.93,
-   "rsi": 79.2,
-   "ma5": 69.68,
-   "ma20": 57.94,
-   "score": 153.8,
-   "why": null
-  },
-  {
-   "code": "3311",
-   "name": "閎暉",
-   "industry": "通信網路",
-   "close": 39.8,
-   "pct": 4.19,
-   "value": 3.65,
-   "volRatio": 14.86,
-   "rsi": 63.9,
-   "ma5": 36.64,
-   "ma20": 35.56,
-   "score": 152.2,
-   "why": null
-  },
-  {
-   "code": "1536",
-   "name": "和大",
-   "industry": "汽車",
-   "close": 47.25,
-   "pct": 1.94,
-   "value": 12.1,
-   "volRatio": 16.07,
-   "rsi": 77.2,
-   "ma5": 42.94,
-   "ma20": 37.11,
-   "score": 150.6,
-   "why": null
-  },
-  {
-   "code": "2353",
-   "name": "宏碁",
-   "industry": "電腦及週邊",
-   "close": 31.1,
-   "pct": 6.51,
-   "value": 11.85,
-   "volRatio": 4.17,
-   "rsi": 72.6,
-   "ma5": 29.32,
-   "ma20": 28.32,
-   "score": 149.6,
-   "why": null
-  },
-  {
-   "code": "1519",
-   "name": "華城",
-   "industry": "電機機械",
-   "close": 671,
+   "code": "3014",
+   "name": "聯陽",
+   "industry": "半導體",
+   "close": 148.5,
    "pct": 10,
-   "value": 29.81,
-   "volRatio": 2.28,
-   "rsi": 77.8,
-   "ma5": 617,
-   "ma20": 553.13,
-   "score": 149,
-   "why": null
-  },
-  {
-   "code": "4739",
-   "name": "康普",
-   "industry": "化學",
-   "close": 70.5,
-   "pct": 3.37,
-   "value": 2.08,
-   "volRatio": 7.09,
-   "rsi": 61.8,
-   "ma5": 65.32,
-   "ma20": 64.23,
-   "score": 147.3,
-   "why": null
-  },
-  {
-   "code": "2033",
-   "name": "佳大",
-   "industry": "鋼鐵",
-   "close": 85.9,
-   "pct": 9.99,
-   "value": 2.06,
-   "volRatio": 3.41,
-   "rsi": 74.8,
-   "ma5": 74.04,
-   "ma20": 69.85,
-   "score": 146.4,
-   "why": null
-  },
-  {
-   "code": "6416",
-   "name": "瑞祺電通",
-   "industry": "通信網路",
-   "close": 208.5,
-   "pct": 7.2,
-   "value": 41.6,
-   "volRatio": 2.83,
-   "rsi": 89.7,
-   "ma5": 183.6,
-   "ma20": 145.93,
-   "score": 146.4,
-   "why": null
-  },
-  {
-   "code": "7765",
-   "name": "中華資安",
-   "industry": "數位雲端",
-   "close": 707,
-   "pct": 9.95,
-   "value": 96.43,
-   "volRatio": 1.19,
-   "rsi": 85.9,
-   "ma5": 665.4,
-   "ma20": 483.18,
-   "score": 145.2,
-   "why": null
-  },
-  {
-   "code": "3022",
-   "name": "威強電",
-   "industry": "電腦及週邊",
-   "close": 102.5,
-   "pct": 8.7,
-   "value": 8.13,
-   "volRatio": 2.8,
-   "rsi": 84.6,
-   "ma5": 95.66,
-   "ma20": 82.63,
-   "score": 143.6,
-   "why": null
-  },
-  {
-   "code": "4938",
-   "name": "和碩",
-   "industry": "電腦及週邊",
-   "close": 93.2,
-   "pct": 4.48,
-   "value": 20.57,
-   "volRatio": 3.83,
-   "rsi": 74.8,
-   "ma5": 86.72,
-   "ma20": 83.7,
-   "score": 143.2,
-   "why": null
-  },
-  {
-   "code": "6166",
-   "name": "凌華",
-   "industry": "電腦及週邊",
-   "close": 140.5,
-   "pct": 9.77,
-   "value": 10.66,
-   "volRatio": 2.01,
-   "rsi": 79.2,
-   "ma5": 132.9,
-   "ma20": 110.2,
-   "score": 141.7,
-   "why": null
-  },
-  {
-   "code": "3443",
-   "name": "創意",
-   "industry": "半導體",
-   "close": 6625,
-   "pct": 9.96,
-   "value": 96.33,
-   "volRatio": 0.6,
-   "rsi": 51.9,
-   "ma5": 6365,
-   "ma20": 6374.25,
-   "score": 140.5,
-   "why": null
-  },
-  {
-   "code": "3016",
-   "name": "嘉晶",
-   "industry": "半導體",
-   "close": 78.4,
-   "pct": 9.96,
-   "value": 6.75,
-   "volRatio": 2.59,
-   "rsi": 42.1,
-   "ma5": 74.94,
-   "ma20": 82.45,
-   "score": 138.9,
-   "why": null
-  },
-  {
-   "code": "3189",
-   "name": "景碩",
-   "industry": "半導體",
-   "close": 391.5,
-   "pct": 9.97,
-   "value": 109.19,
-   "volRatio": 1.02,
-   "rsi": 32.2,
-   "ma5": 370.6,
-   "ma20": 458.6,
-   "score": 138.5,
-   "why": null
-  },
-  {
-   "code": "7823",
-   "name": "奧義賽博-KY創",
-   "industry": "數位雲端",
-   "close": 149.5,
-   "pct": 9.93,
-   "value": 2.5,
-   "volRatio": 2.16,
+   "value": 12.42,
+   "volRatio": 11.01,
    "rsi": 83.5,
-   "ma5": 137.1,
-   "ma20": 96.3,
-   "score": 137,
+   "ma5": 130.6,
+   "ma20": 123.53,
+   "score": 174.9,
    "why": null
   },
   {
-   "code": "4977",
-   "name": "眾達-KY",
-   "industry": "通信網路",
-   "close": 141.5,
-   "pct": 9.69,
-   "value": 8.32,
-   "volRatio": 1.48,
-   "rsi": 61.1,
-   "ma5": 132.7,
-   "ma20": 130.07,
-   "score": 136.1,
+   "code": "6541",
+   "name": "泰福-KY",
+   "industry": "生技醫療",
+   "close": 40.3,
+   "pct": 9.96,
+   "value": 2.24,
+   "volRatio": 18.23,
+   "rsi": 91.7,
+   "ma5": 33.65,
+   "ma20": 26.21,
+   "score": 167.4,
    "why": null
   },
   {
-   "code": "3023",
-   "name": "信邦",
-   "industry": "電子零組件",
-   "close": 323.5,
-   "pct": 4.69,
-   "value": 17.52,
-   "volRatio": 2.92,
-   "rsi": 66.7,
-   "ma5": 312,
-   "ma20": 290.1,
-   "score": 135.9,
-   "why": null
-  },
-  {
-   "code": "3653",
-   "name": "健策",
-   "industry": "電子零組件",
-   "close": 5515,
-   "pct": 7.71,
-   "value": 79.22,
-   "volRatio": 0.97,
-   "rsi": 61.1,
-   "ma5": 4997,
-   "ma20": 5043.75,
-   "score": 135.9,
-   "why": null
-  },
-  {
-   "code": "8996",
-   "name": "高力",
-   "industry": "電機機械",
-   "close": 1245,
-   "pct": 9.69,
-   "value": 25.94,
-   "volRatio": 0.78,
-   "rsi": 52.5,
-   "ma5": 1198,
-   "ma20": 1210.05,
-   "score": 135.4,
-   "why": null
-  },
-  {
-   "code": "8046",
-   "name": "南電",
-   "industry": "電子零組件",
-   "close": 498.5,
-   "pct": 9.92,
-   "value": 61.12,
-   "volRatio": 0.94,
-   "rsi": 29.7,
-   "ma5": 470.1,
-   "ma20": 584.1,
-   "score": 135.1,
-   "why": null
-  },
-  {
-   "code": "2464",
-   "name": "盟立",
-   "industry": "其他電子",
-   "close": 201,
-   "pct": 4.15,
-   "value": 106.03,
-   "volRatio": 1.96,
-   "rsi": 62,
-   "ma5": 189.9,
-   "ma20": 175.85,
-   "score": 134.4,
-   "why": null
-  },
-  {
-   "code": "3037",
-   "name": "欣興",
-   "industry": "電子零組件",
-   "close": 608,
+   "code": "2427",
+   "name": "三商電",
+   "industry": "資訊服務",
+   "close": 22.65,
    "pct": 9.95,
-   "value": 101.61,
-   "volRatio": 0.53,
-   "rsi": 39.7,
-   "ma5": 568,
-   "ma20": 650.05,
-   "score": 134.2,
-   "why": null
-  },
-  {
-   "code": "6442",
-   "name": "光聖",
-   "industry": "通信網路",
-   "close": 995,
-   "pct": 7.68,
-   "value": 27.6,
-   "volRatio": 1.32,
-   "rsi": 49.2,
-   "ma5": 937.6,
-   "ma20": 977.7,
-   "score": 134,
-   "why": null
-  },
-  {
-   "code": "2313",
-   "name": "華通",
-   "industry": "電子零組件",
-   "close": 190,
-   "pct": 8.26,
-   "value": 95.69,
-   "volRatio": 1.06,
-   "rsi": 40.1,
-   "ma5": 179.2,
-   "ma20": 196,
-   "score": 133.1,
-   "why": null
-  },
-  {
-   "code": "2059",
-   "name": "川湖",
-   "industry": "電子零組件",
-   "close": 6455,
-   "pct": 9.97,
-   "value": 19.54,
-   "volRatio": 0.5,
-   "rsi": 48.7,
-   "ma5": 5708,
-   "ma20": 6277,
-   "score": 132.8,
+   "value": 0.89,
+   "volRatio": 7.95,
+   "rsi": 75.4,
+   "ma5": 20.46,
+   "ma20": 19.22,
+   "score": 163.3,
    "why": null
   },
   {
    "code": "8454",
    "name": "富邦媒",
    "industry": "數位雲端",
-   "close": 223,
-   "pct": 9.85,
-   "value": 1.83,
-   "volRatio": 1.8,
-   "rsi": 62.4,
-   "ma5": 217.9,
-   "ma20": 210.55,
-   "score": 132.6,
+   "close": 233.5,
+   "pct": 4.71,
+   "value": 7.8,
+   "volRatio": 6.64,
+   "rsi": 66,
+   "ma5": 220.1,
+   "ma20": 211.97,
+   "score": 157.1,
    "why": null
   },
   {
-   "code": "2393",
-   "name": "億光",
+   "code": "6706",
+   "name": "惠特",
    "industry": "光電",
-   "close": 61.8,
-   "pct": 6.19,
-   "value": 2.62,
-   "volRatio": 2.96,
-   "rsi": 58.4,
-   "ma5": 59.66,
-   "ma20": 59.67,
-   "score": 132.4,
+   "close": 112,
+   "pct": 9.8,
+   "value": 4.47,
+   "volRatio": 3.82,
+   "rsi": 59.6,
+   "ma5": 94.74,
+   "ma20": 95.08,
+   "score": 152.5,
    "why": null
   },
   {
-   "code": "3014",
-   "name": "聯陽",
-   "industry": "半導體",
-   "close": 135,
+   "code": "2480",
+   "name": "敦陽科",
+   "industry": "資訊服務",
+   "close": 232.5,
+   "pct": 9.93,
+   "value": 10.47,
+   "volRatio": 2.85,
+   "rsi": 74.1,
+   "ma5": 209.7,
+   "ma20": 196.95,
+   "score": 148.8,
+   "why": null
+  },
+  {
+   "code": "3029",
+   "name": "零壹",
+   "industry": "資訊服務",
+   "close": 184.5,
+   "pct": 8.21,
+   "value": 50.97,
+   "volRatio": 2.31,
+   "rsi": 76.9,
+   "ma5": 169.8,
+   "ma20": 155.47,
+   "score": 146.2,
+   "why": null
+  },
+  {
+   "code": "8374",
+   "name": "羅昇",
+   "industry": "電機機械",
+   "close": 79.8,
+   "pct": 9.47,
+   "value": 3.7,
+   "volRatio": 3.21,
+   "rsi": 66.1,
+   "ma5": 72.6,
+   "ma20": 66,
+   "score": 145.8,
+   "why": null
+  },
+  {
+   "code": "5288",
+   "name": "豐祥-KY",
+   "industry": "電機機械",
+   "close": 213.5,
+   "pct": 8.65,
+   "value": 1.86,
+   "volRatio": 3.71,
+   "rsi": 90,
+   "ma5": 192.6,
+   "ma20": 172.4,
+   "score": 144.3,
+   "why": null
+  },
+  {
+   "code": "6416",
+   "name": "瑞祺電通",
+   "industry": "通信網路",
+   "close": 220.5,
+   "pct": 5.76,
+   "value": 55.08,
+   "volRatio": 2.92,
+   "rsi": 91.1,
+   "ma5": 194,
+   "ma20": 151.72,
+   "score": 144,
+   "why": null
+  },
+  {
+   "code": "6902",
+   "name": "GOGOLOOK",
+   "industry": "數位雲端",
+   "close": 177,
+   "pct": 9.94,
+   "value": 4.16,
+   "volRatio": 2.52,
+   "rsi": 77.5,
+   "ma5": 150.8,
+   "ma20": 132.1,
+   "score": 142.2,
+   "why": null
+  },
+  {
+   "code": "6214",
+   "name": "精誠",
+   "industry": "資訊服務",
+   "close": 237,
+   "pct": 9.98,
+   "value": 9.49,
+   "volRatio": 2.02,
+   "rsi": 73.8,
+   "ma5": 227.5,
+   "ma20": 197.57,
+   "score": 141.9,
+   "why": null
+  },
+  {
+   "code": "1907",
+   "name": "永豐餘",
+   "industry": "造紙",
+   "close": 24.25,
+   "pct": 0.83,
+   "value": 11.28,
+   "volRatio": 66.76,
+   "rsi": 43.9,
+   "ma5": 24.11,
+   "ma20": 24.34,
+   "score": 141,
+   "why": null
+  },
+  {
+   "code": "2466",
+   "name": "冠西電",
+   "industry": "光電",
+   "close": 450,
    "pct": 9.76,
-   "value": 1.79,
-   "volRatio": 1.82,
-   "rsi": 67.7,
-   "ma5": 125.5,
-   "ma20": 122.3,
-   "score": 132.4,
+   "value": 19.52,
+   "volRatio": 1.43,
+   "rsi": 57.2,
+   "ma5": 392,
+   "ma20": 398.2,
+   "score": 139.6,
+   "why": null
+  },
+  {
+   "code": "3704",
+   "name": "合勤控",
+   "industry": "通信網路",
+   "close": 58.8,
+   "pct": 5,
+   "value": 42.95,
+   "volRatio": 2.75,
+   "rsi": 79.9,
+   "ma5": 55.58,
+   "ma20": 45.9,
+   "score": 139.3,
+   "why": null
+  },
+  {
+   "code": "6205",
+   "name": "詮欣",
+   "industry": "電子零組件",
+   "close": 67,
+   "pct": 4.52,
+   "value": 1.63,
+   "volRatio": 4.63,
+   "rsi": 69.8,
+   "ma5": 61.24,
+   "ma20": 56.3,
+   "score": 138.7,
+   "why": null
+  },
+  {
+   "code": "2534",
+   "name": "宏盛",
+   "industry": "建材營造",
+   "close": 15.2,
+   "pct": 1,
+   "value": 0.85,
+   "volRatio": 9.55,
+   "rsi": 61.9,
+   "ma5": 15.22,
+   "ma20": 14.71,
+   "score": 136.3,
+   "why": null
+  },
+  {
+   "code": "2471",
+   "name": "資通",
+   "industry": "資訊服務",
+   "close": 100.5,
+   "pct": 9.48,
+   "value": 20.59,
+   "volRatio": 0.75,
+   "rsi": 66.2,
+   "ma5": 94.7,
+   "ma20": 88.65,
+   "score": 133.6,
+   "why": null
+  },
+  {
+   "code": "8462",
+   "name": "柏文",
+   "industry": "運動休閒",
+   "close": 160,
+   "pct": 4.23,
+   "value": 0.72,
+   "volRatio": 4.46,
+   "rsi": 55.8,
+   "ma5": 155.3,
+   "ma20": 154.45,
+   "score": 133,
+   "why": null
+  },
+  {
+   "code": "2033",
+   "name": "佳大",
+   "industry": "鋼鐵",
+   "close": 79.2,
+   "pct": -7.8,
+   "value": 4.76,
+   "volRatio": 7.13,
+   "rsi": 62.7,
+   "ma5": 76.36,
+   "ma20": 70.5,
+   "score": 131.8,
+   "why": null
+  },
+  {
+   "code": "5258",
+   "name": "虹堡",
+   "industry": "電腦及週邊",
+   "close": 58.5,
+   "pct": 3.91,
+   "value": 3.35,
+   "volRatio": 3.56,
+   "rsi": 73.2,
+   "ma5": 54.68,
+   "ma20": 48.8,
+   "score": 131.5,
+   "why": null
+  },
+  {
+   "code": "3501",
+   "name": "維熹",
+   "industry": "電子零組件",
+   "close": 35.35,
+   "pct": -0.42,
+   "value": 0.72,
+   "volRatio": 22.42,
+   "rsi": 58.1,
+   "ma5": 35.22,
+   "ma20": 34.54,
+   "score": 131.3,
+   "why": null
+  },
+  {
+   "code": "4906",
+   "name": "正文",
+   "industry": "通信網路",
+   "close": 37.5,
+   "pct": 4.9,
+   "value": 7.97,
+   "volRatio": 2.43,
+   "rsi": 67.6,
+   "ma5": 36.3,
+   "ma20": 33.47,
+   "score": 129.2,
+   "why": null
+  },
+  {
+   "code": "3532",
+   "name": "台勝科",
+   "industry": "半導體",
+   "close": 199,
+   "pct": -1.49,
+   "value": 26.46,
+   "volRatio": 4.17,
+   "rsi": 57.1,
+   "ma5": 190.4,
+   "ma20": 190.95,
+   "score": 129.1,
+   "why": null
+  },
+  {
+   "code": "2406",
+   "name": "國碩",
+   "industry": "光電",
+   "close": 25.6,
+   "pct": 6.22,
+   "value": 2.03,
+   "volRatio": 2.5,
+   "rsi": 57,
+   "ma5": 24.22,
+   "ma20": 24.55,
+   "score": 127.7,
+   "why": null
+  },
+  {
+   "code": "7765",
+   "name": "中華資安",
+   "industry": "數位雲端",
+   "close": 777,
+   "pct": 9.9,
+   "value": 12.02,
+   "volRatio": 0.12,
+   "rsi": 87.6,
+   "ma5": 698,
+   "ma20": 507.45,
+   "score": 127.5,
+   "why": null
+  },
+  {
+   "code": "3037",
+   "name": "欣興",
+   "industry": "電子零組件",
+   "close": 631,
+   "pct": 3.78,
+   "value": 265.25,
+   "volRatio": 1.39,
+   "rsi": 45.9,
+   "ma5": 577,
+   "ma20": 649.3,
+   "score": 126.7,
+   "why": null
+  },
+  {
+   "code": "4938",
+   "name": "和碩",
+   "industry": "電腦及週邊",
+   "close": 94.5,
+   "pct": 1.39,
+   "value": 18.11,
+   "volRatio": 2.98,
+   "rsi": 74.4,
+   "ma5": 88.76,
+   "ma20": 84.21,
+   "score": 126.6,
+   "why": null
+  },
+  {
+   "code": "2453",
+   "name": "凌群",
+   "industry": "資訊服務",
+   "close": 66.8,
+   "pct": 7.4,
+   "value": 4.48,
+   "volRatio": 1.36,
+   "rsi": 57.7,
+   "ma5": 63.2,
+   "ma20": 63.77,
+   "score": 125.6,
+   "why": null
+  },
+  {
+   "code": "5243",
+   "name": "乙盛-KY",
+   "industry": "光電",
+   "close": 82.4,
+   "pct": 4.83,
+   "value": 3.04,
+   "volRatio": 2.39,
+   "rsi": 61.6,
+   "ma5": 75.88,
+   "ma20": 75.94,
+   "score": 124.4,
    "why": null
   }
  ],
  "reversal": [
   {
-   "code": "2393",
-   "name": "億光",
-   "industry": "光電",
-   "close": 61.8,
-   "pct": 6.19,
-   "value": 2.62,
-   "volRatio": 2.96,
-   "rsi": 58.4,
-   "ma5": 59.66,
-   "ma20": 59.67,
-   "score": 47.8,
+   "code": "2515",
+   "name": "中工",
+   "industry": "建材營造",
+   "close": 9.5,
+   "pct": 3.37,
+   "value": 0.84,
+   "volRatio": 3.13,
+   "rsi": 43.3,
+   "ma5": 9.24,
+   "ma20": 9.41,
+   "score": 51.3,
    "why": [
     "收盤站上 5MA",
-    "量能 3.0 倍",
-    "RSI 43→58",
+    "量能 3.1 倍",
+    "RSI 32→43",
     "同步突破 20MA"
    ]
   },
   {
-   "code": "8070",
-   "name": "長華*",
-   "industry": "電子通路",
-   "close": 39.35,
-   "pct": 4.24,
-   "value": 1.84,
-   "volRatio": 1.62,
-   "rsi": 28.4,
-   "ma5": 38.87,
-   "ma20": 43.12,
-   "score": 37.4,
+   "code": "4904",
+   "name": "遠傳",
+   "industry": "通信網路",
+   "close": 103,
+   "pct": 1.48,
+   "value": 13.45,
+   "volRatio": 1.76,
+   "rsi": 40,
+   "ma5": 101.7,
+   "ma20": 103.55,
+   "score": 31.7,
    "why": [
     "收盤站上 5MA",
-    "量能 1.6 倍",
-    "RSI 18→28",
+    "量能 1.8 倍",
+    "RSI 35→40",
     "20MA 尚未突破"
+   ]
+  },
+  {
+   "code": "2606",
+   "name": "裕民",
+   "industry": "航運",
+   "close": 71,
+   "pct": 5.81,
+   "value": 3.11,
+   "volRatio": 1.74,
+   "rsi": 60.1,
+   "ma5": 67.86,
+   "ma20": 67.52,
+   "score": 29.4,
+   "why": [
+    "收盤站上 5MA",
+    "量能 1.7 倍",
+    "RSI 49→60",
+    "同步突破 20MA"
    ]
   }
  ],
  "sectors": [
   {
    "name": "數位雲端",
-   "count": 5,
+   "count": 6,
    "upRatio": 100,
-   "avgPct": 9.92,
-   "valueShare": 2.2,
-   "score": 121.6,
+   "avgPct": 8.33,
+   "valueShare": 0.7,
+   "score": 107.3,
    "leaders": [
     {
      "code": "7765",
      "name": "中華資安",
-     "pct": 9.95
+     "pct": 9.9
+    },
+    {
+     "code": "8454",
+     "name": "富邦媒",
+     "pct": 4.71
     },
     {
      "code": "6902",
      "name": "GOGOLOOK",
-     "pct": 9.9
+     "pct": 9.94
+    }
+   ]
+  },
+  {
+   "name": "資訊服務",
+   "count": 10,
+   "upRatio": 90,
+   "avgPct": 7.24,
+   "valueShare": 2.8,
+   "score": 96.7,
+   "leaders": [
+    {
+     "code": "3029",
+     "name": "零壹",
+     "pct": 8.21
     },
     {
-     "code": "7823",
-     "name": "奧義賽博-KY創",
-     "pct": 9.93
+     "code": "2471",
+     "name": "資通",
+     "pct": 9.48
+    },
+    {
+     "code": "2468",
+     "name": "華經",
+     "pct": 6.04
+    }
+   ]
+  },
+  {
+   "name": "航運",
+   "count": 12,
+   "upRatio": 75,
+   "avgPct": 2.12,
+   "valueShare": 1.8,
+   "score": 48.8,
+   "leaders": [
+    {
+     "code": "2603",
+     "name": "長榮",
+     "pct": 3.26
+    },
+    {
+     "code": "2609",
+     "name": "陽明",
+     "pct": 2.46
+    },
+    {
+     "code": "2618",
+     "name": "長榮航",
+     "pct": 3.26
+    }
+   ]
+  },
+  {
+   "name": "食品",
+   "count": 3,
+   "upRatio": 100,
+   "avgPct": 1.02,
+   "valueShare": 0.2,
+   "score": 48.3,
+   "leaders": [
+    {
+     "code": "1216",
+     "name": "統一",
+     "pct": 1.43
+    },
+    {
+     "code": "1229",
+     "name": "聯華",
+     "pct": 1.16
+    },
+    {
+     "code": "1215",
+     "name": "卜蜂",
+     "pct": 0.47
     }
    ]
   },
   {
    "name": "半導體",
    "count": 50,
-   "upRatio": 98,
-   "avgPct": 5.13,
-   "valueShare": 29,
-   "score": 109.2,
+   "upRatio": 38,
+   "avgPct": -0.09,
+   "valueShare": 29.3,
+   "score": 43.8,
    "leaders": [
     {
      "code": "2330",
      "name": "台積電",
-     "pct": 0.94
+     "pct": 1.64
     },
     {
      "code": "2454",
      "name": "聯發科",
-     "pct": 5.76
+     "pct": 1.22
     },
     {
-     "code": "3189",
-     "name": "景碩",
-     "pct": 9.97
+     "code": "3443",
+     "name": "創意",
+     "pct": 3.47
     }
    ]
   },
   {
-   "name": "電子零組件",
-   "count": 55,
-   "upRatio": 94.5,
-   "avgPct": 4.74,
-   "valueShare": 21.9,
-   "score": 97.6,
+   "name": "其他",
+   "count": 14,
+   "upRatio": 71.4,
+   "avgPct": 1.23,
+   "valueShare": 2.3,
+   "score": 40.7,
    "leaders": [
     {
-     "code": "6213",
-     "name": "聯茂",
-     "pct": 3.66
+     "code": "0050",
+     "name": "元大台灣50",
+     "pct": 0.77
     },
     {
-     "code": "3037",
-     "name": "欣興",
-     "pct": 9.95
+     "code": "0056",
+     "name": "元大高股息",
+     "pct": 0.31
     },
     {
-     "code": "2308",
-     "name": "台達電",
-     "pct": 5.26
+     "code": "8033",
+     "name": "雷虎",
+     "pct": -0.38
+    }
+   ]
+  },
+  {
+   "name": "生技醫療",
+   "count": 8,
+   "upRatio": 62.5,
+   "avgPct": 1.5,
+   "valueShare": 1.2,
+   "score": 38.2,
+   "leaders": [
+    {
+     "code": "6446",
+     "name": "藥華藥",
+     "pct": -2.4
+    },
+    {
+     "code": "6472",
+     "name": "保瑞",
+     "pct": 6.5
+    },
+    {
+     "code": "1795",
+     "name": "美時",
+     "pct": 0.31
     }
    ]
   },
   {
    "name": "光電",
    "count": 25,
-   "upRatio": 96,
-   "avgPct": 4.77,
-   "valueShare": 4.1,
-   "score": 80.6,
+   "upRatio": 52,
+   "avgPct": 1.45,
+   "valueShare": 3.4,
+   "score": 35.7,
    "leaders": [
     {
      "code": "3008",
      "name": "大立光",
-     "pct": 4.8
+     "pct": -1.06
     },
     {
-     "code": "2374",
-     "name": "佳能",
-     "pct": 0.78
+     "code": "2466",
+     "name": "冠西電",
+     "pct": 9.76
     },
     {
      "code": "3406",
      "name": "玉晶光",
-     "pct": 6.04
-    }
-   ]
-  },
-  {
-   "name": "電腦及週邊",
-   "count": 35,
-   "upRatio": 97.1,
-   "avgPct": 4.1,
-   "valueShare": 8.1,
-   "score": 79.8,
-   "leaders": [
-    {
-     "code": "3017",
-     "name": "奇鋐",
-     "pct": 3.08
-    },
-    {
-     "code": "2301",
-     "name": "光寶科",
-     "pct": 6.73
-    },
-    {
-     "code": "6669",
-     "name": "緯穎",
-     "pct": 3.47
-    }
-   ]
-  },
-  {
-   "name": "電機機械",
-   "count": 23,
-   "upRatio": 95.7,
-   "avgPct": 3.9,
-   "valueShare": 5.6,
-   "score": 75,
-   "leaders": [
-    {
-     "code": "2049",
-     "name": "上銀",
-     "pct": 3.51
-    },
-    {
-     "code": "4576",
-     "name": "大銀微系統",
-     "pct": 5.05
-    },
-    {
-     "code": "4540",
-     "name": "全球傳動",
-     "pct": 4.45
-    }
-   ]
-  },
-  {
-   "name": "資訊服務",
-   "count": 9,
-   "upRatio": 100,
-   "avgPct": 4.21,
-   "valueShare": 1.1,
-   "score": 74.8,
-   "leaders": [
-    {
-     "code": "2471",
-     "name": "資通",
-     "pct": 8.13
-    },
-    {
-     "code": "3029",
-     "name": "零壹",
-     "pct": 3.96
-    },
-    {
-     "code": "2468",
-     "name": "華經",
-     "pct": 2.51
+     "pct": -1.14
     }
    ]
   },
   {
    "name": "通信網路",
-   "count": 19,
-   "upRatio": 89.5,
-   "avgPct": 3.7,
-   "valueShare": 7.6,
-   "score": 73,
+   "count": 20,
+   "upRatio": 50,
+   "avgPct": 0.82,
+   "valueShare": 9,
+   "score": 35.5,
    "leaders": [
-    {
-     "code": "2345",
-     "name": "智邦",
-     "pct": 4.59
-    },
     {
      "code": "6285",
      "name": "啟碁",
-     "pct": 1.15
+     "pct": 2.45
     },
     {
-     "code": "5388",
-     "name": "中磊",
-     "pct": 0.44
+     "code": "6416",
+     "name": "瑞祺電通",
+     "pct": 5.76
+    },
+    {
+     "code": "3704",
+     "name": "合勤控",
+     "pct": 5
     }
    ]
   },
   {
-   "name": "其他電子",
-   "count": 19,
-   "upRatio": 89.5,
-   "avgPct": 3.48,
-   "valueShare": 6.3,
-   "score": 70,
+   "name": "金融保險",
+   "count": 17,
+   "upRatio": 70.6,
+   "avgPct": 0.44,
+   "valueShare": 3.1,
+   "score": 34.9,
    "leaders": [
     {
-     "code": "2464",
-     "name": "盟立",
-     "pct": 4.15
+     "code": "2891",
+     "name": "中信金",
+     "pct": 1.57
     },
     {
-     "code": "2317",
-     "name": "鴻海",
-     "pct": 2.69
+     "code": "2886",
+     "name": "兆豐金",
+     "pct": 1.29
     },
     {
-     "code": "3665",
-     "name": "貿聯-KY",
-     "pct": 6.64
-    }
-   ]
-  },
-  {
-   "name": "運動休閒",
-   "count": 5,
-   "upRatio": 100,
-   "avgPct": 3.3,
-   "valueShare": 0.1,
-   "score": 66.5,
-   "leaders": [
-    {
-     "code": "9910",
-     "name": "豐泰",
-     "pct": 6.45
-    },
-    {
-     "code": "6890",
-     "name": "來億-KY",
-     "pct": 7
-    },
-    {
-     "code": "9904",
-     "name": "寶成",
-     "pct": 1.67
+     "code": "2880",
+     "name": "華南金",
+     "pct": -0.55
     }
    ]
   },
@@ -727,388 +746,388 @@
    "name": "塑膠",
    "count": 4,
    "upRatio": 75,
-   "avgPct": 3.4,
-   "valueShare": 2.8,
-   "score": 60.1,
+   "avgPct": 0.25,
+   "valueShare": 2.3,
+   "score": 34.3,
    "leaders": [
     {
      "code": "1303",
      "name": "南亞",
-     "pct": 5.26
+     "pct": 2.11
     },
     {
      "code": "1326",
      "name": "台化",
-     "pct": 6.21
+     "pct": 0.79
     },
     {
      "code": "1301",
      "name": "台塑",
-     "pct": 2.57
+     "pct": 0.67
     }
    ]
   },
   {
-   "name": "汽車",
-   "count": 5,
-   "upRatio": 100,
-   "avgPct": 2.46,
-   "valueShare": 0.4,
-   "score": 60.1,
+   "name": "電子零組件",
+   "count": 52,
+   "upRatio": 32.7,
+   "avgPct": -0.66,
+   "valueShare": 22.9,
+   "score": 30.7,
    "leaders": [
     {
-     "code": "1536",
-     "name": "和大",
-     "pct": 1.94
+     "code": "3037",
+     "name": "欣興",
+     "pct": 3.78
     },
     {
-     "code": "2254",
-     "name": "巨鎧精密-創",
-     "pct": 2.13
+     "code": "8046",
+     "name": "南電",
+     "pct": -1.5
     },
     {
-     "code": "2233",
-     "name": "宇隆",
-     "pct": 6.61
+     "code": "2308",
+     "name": "台達電",
+     "pct": -0.91
     }
    ]
   },
   {
-   "name": "其他",
-   "count": 12,
-   "upRatio": 91.7,
-   "avgPct": 2.29,
-   "valueShare": 2.1,
-   "score": 57.1,
+   "name": "建材營造",
+   "count": 7,
+   "upRatio": 57.1,
+   "avgPct": 0.68,
+   "valueShare": 0.1,
+   "score": 28.4,
    "leaders": [
     {
-     "code": "0050",
-     "name": "元大台灣50",
-     "pct": 2.19
+     "code": "2548",
+     "name": "華固",
+     "pct": -3.18
     },
     {
-     "code": "0056",
-     "name": "元大高股息",
-     "pct": 2.15
+     "code": "2534",
+     "name": "宏盛",
+     "pct": 1
     },
     {
-     "code": "0052",
-     "name": "富邦科技",
-     "pct": 2.5
+     "code": "2515",
+     "name": "中工",
+     "pct": 3.37
     }
    ]
   },
   {
    "name": "鋼鐵",
    "count": 6,
-   "upRatio": 83.3,
-   "avgPct": 2.45,
-   "valueShare": 0.2,
-   "score": 53.1,
+   "upRatio": 66.7,
+   "avgPct": -0.13,
+   "valueShare": 0.3,
+   "score": 25.9,
    "leaders": [
-    {
-     "code": "2027",
-     "name": "大成鋼",
-     "pct": 1.08
-    },
     {
      "code": "2033",
      "name": "佳大",
-     "pct": 9.99
+     "pct": -7.8
     },
     {
-     "code": "2002",
-     "name": "中鋼",
-     "pct": 0.87
+     "code": "2027",
+     "name": "大成鋼",
+     "pct": 1.71
+    },
+    {
+     "code": "2006",
+     "name": "東和鋼鐵",
+     "pct": 2.58
     }
    ]
   },
   {
-   "name": "航運",
-   "count": 12,
-   "upRatio": 91.7,
-   "avgPct": 1.29,
-   "valueShare": 0.8,
-   "score": 47.8,
+   "name": "紡織纖維",
+   "count": 4,
+   "upRatio": 50,
+   "avgPct": 0.56,
+   "valueShare": 0.2,
+   "score": 24.7,
    "leaders": [
     {
-     "code": "2603",
-     "name": "長榮",
-     "pct": 2.15
+     "code": "1402",
+     "name": "遠東新",
+     "pct": 0.19
     },
     {
-     "code": "2618",
-     "name": "長榮航",
-     "pct": 0.22
+     "code": "1476",
+     "name": "儒鴻",
+     "pct": -0.4
     },
     {
-     "code": "2609",
-     "name": "陽明",
-     "pct": 1.84
+     "code": "1477",
+     "name": "聚陽",
+     "pct": -0.18
+    }
+   ]
+  },
+  {
+   "name": "其他電子",
+   "count": 19,
+   "upRatio": 42.1,
+   "avgPct": -0.2,
+   "valueShare": 5.6,
+   "score": 20.8,
+   "leaders": [
+    {
+     "code": "2464",
+     "name": "盟立",
+     "pct": 1.24
+    },
+    {
+     "code": "2317",
+     "name": "鴻海",
+     "pct": -1.53
+    },
+    {
+     "code": "3665",
+     "name": "貿聯-KY",
+     "pct": 0
+    }
+   ]
+  },
+  {
+   "name": "電機機械",
+   "count": 21,
+   "upRatio": 38.1,
+   "avgPct": -0.11,
+   "valueShare": 3.7,
+   "score": 18.1,
+   "leaders": [
+    {
+     "code": "8996",
+     "name": "高力",
+     "pct": 1.61
+    },
+    {
+     "code": "2049",
+     "name": "上銀",
+     "pct": -3.02
+    },
+    {
+     "code": "1519",
+     "name": "華城",
+     "pct": -3.13
+    }
+   ]
+  },
+  {
+   "name": "電腦及週邊",
+   "count": 32,
+   "upRatio": 21.9,
+   "avgPct": -0.74,
+   "valueShare": 7.6,
+   "score": 10.4,
+   "leaders": [
+    {
+     "code": "3017",
+     "name": "奇鋐",
+     "pct": -2.79
+    },
+    {
+     "code": "6669",
+     "name": "緯穎",
+     "pct": 0.61
+    },
+    {
+     "code": "2301",
+     "name": "光寶科",
+     "pct": -1.74
     }
    ]
   },
   {
    "name": "化學",
-   "count": 5,
-   "upRatio": 80,
-   "avgPct": 1.92,
+   "count": 4,
+   "upRatio": 25,
+   "avgPct": -0.47,
    "valueShare": 0.1,
-   "score": 47.4,
+   "score": 6.3,
    "leaders": [
-    {
-     "code": "4739",
-     "name": "康普",
-     "pct": 3.37
-    },
     {
      "code": "4763",
      "name": "材料*-KY",
-     "pct": 0.88
+     "pct": -1.16
+    },
+    {
+     "code": "4770",
+     "name": "上品",
+     "pct": 3.82
     },
     {
      "code": "1717",
      "name": "長興",
-     "pct": 3.7
+     "pct": -0.42
     }
    ]
   },
   {
-   "name": "綠能環保",
-   "count": 3,
-   "upRatio": 66.7,
-   "avgPct": 2.41,
-   "valueShare": 0.3,
-   "score": 46.2,
-   "leaders": [
-    {
-     "code": "7610",
-     "name": "聯友金屬-創",
-     "pct": 2.56
-    },
-    {
-     "code": "8422",
-     "name": "可寧衛*",
-     "pct": -1.72
-    },
-    {
-     "code": "6944",
-     "name": "兆聯實業",
-     "pct": 6.39
-    }
-   ]
-  },
-  {
-   "name": "建材營造",
-   "count": 4,
-   "upRatio": 75,
-   "avgPct": 1.22,
+   "name": "運動休閒",
+   "count": 5,
+   "upRatio": 40,
+   "avgPct": -1.4,
    "valueShare": 0.1,
-   "score": 39.9,
+   "score": 4.9,
    "leaders": [
     {
-     "code": "2548",
-     "name": "華固",
+     "code": "6890",
+     "name": "來億-KY",
+     "pct": -10
+    },
+    {
+     "code": "9904",
+     "name": "寶成",
      "pct": 0
     },
     {
-     "code": "2542",
-     "name": "興富發",
-     "pct": 1.21
-    },
-    {
-     "code": "2597",
-     "name": "潤弘",
-     "pct": 1.76
-    }
-   ]
-  },
-  {
-   "name": "金融保險",
-   "count": 18,
-   "upRatio": 66.7,
-   "avgPct": 0.8,
-   "valueShare": 2.7,
-   "score": 35.7,
-   "leaders": [
-    {
-     "code": "2891",
-     "name": "中信金",
-     "pct": 3.05
-    },
-    {
-     "code": "2886",
-     "name": "兆豐金",
-     "pct": 0.71
-    },
-    {
-     "code": "2880",
-     "name": "華南金",
-     "pct": 0.84
+     "code": "8478",
+     "name": "東哥遊艇",
+     "pct": 1.55
     }
    ]
   },
   {
    "name": "電子通路",
    "count": 8,
-   "upRatio": 62.5,
-   "avgPct": 0.74,
+   "upRatio": 25,
+   "avgPct": -1.3,
    "valueShare": 1.5,
-   "score": 32.4,
+   "score": 1.1,
    "leaders": [
     {
      "code": "3036",
      "name": "文曄",
-     "pct": -2.9
+     "pct": -4.83
     },
     {
      "code": "3702",
      "name": "大聯大",
-     "pct": -3.78
+     "pct": -3.38
     },
     {
      "code": "2347",
      "name": "聯強",
-     "pct": 1.09
+     "pct": 1.35
     }
    ]
   },
   {
-   "name": "生技醫療",
-   "count": 8,
-   "upRatio": 50,
-   "avgPct": -0.63,
-   "valueShare": 1,
-   "score": 15.9,
+   "name": "汽車",
+   "count": 4,
+   "upRatio": 25,
+   "avgPct": -1.93,
+   "valueShare": 0.3,
+   "score": -5.1,
    "leaders": [
     {
-     "code": "6446",
-     "name": "藥華藥",
-     "pct": 1.04
+     "code": "2233",
+     "name": "宇隆",
+     "pct": -6.61
     },
     {
-     "code": "1795",
-     "name": "美時",
-     "pct": -5.36
+     "code": "2254",
+     "name": "巨鎧精密-創",
+     "pct": 0.35
     },
     {
-     "code": "6472",
-     "name": "保瑞",
-     "pct": -4.84
+     "code": "1536",
+     "name": "和大",
+     "pct": -1.27
     }
    ]
   },
   {
-   "name": "食品",
-   "count": 3,
-   "upRatio": 33.3,
-   "avgPct": -0.15,
-   "valueShare": 0.1,
-   "score": 12.3,
-   "leaders": [
-    {
-     "code": "1216",
-     "name": "統一",
-     "pct": 0
-    },
-    {
-     "code": "1229",
-     "name": "聯華",
-     "pct": 0.47
-    },
-    {
-     "code": "1215",
-     "name": "卜蜂",
-     "pct": -0.92
-    }
-   ]
-  },
-  {
-   "name": "紡織纖維",
+   "name": "綠能環保",
    "count": 3,
    "upRatio": 0,
-   "avgPct": -1.46,
+   "avgPct": -2.09,
    "valueShare": 0.2,
-   "score": -11.4,
+   "score": -16.5,
    "leaders": [
     {
-     "code": "1402",
-     "name": "遠東新",
-     "pct": -1.51
+     "code": "7610",
+     "name": "聯友金屬-創",
+     "pct": -2.5
     },
     {
-     "code": "1477",
-     "name": "聚陽",
-     "pct": -2.08
+     "code": "8422",
+     "name": "可寧衛*",
+     "pct": -1.32
     },
     {
-     "code": "1476",
-     "name": "儒鴻",
-     "pct": -0.79
+     "code": "6944",
+     "name": "兆聯實業",
+     "pct": -2.44
     }
    ]
   }
  ],
  "news": [
   {
-   "title": "華爾街看好Alphabet具35%漲幅潛力 AI成長動能壓過蘋果",
-   "link": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%88%BE%E8%A1%97%E7%9C%8B%E5%A5%BDalphabet%E5%85%B735-%E6%BC%B2%E5%B9%85%E6%BD%9B%E5%8A%9B-ai%E6%88%90%E9%95%B7%E5%8B%95%E8%83%BD%E5%A3%93%E9%81%8E%E8%98%8B%E6%9E%9C-143815545.html",
-   "time": "Wed, 30 Dec 2026 14:38:15 GMT"
+   "title": "思科系統股價週三創歷史新高 AI與資安需求推升市值破5300億美元",
+   "link": "https://tw.stock.yahoo.com/news/%E6%80%9D%E7%A7%91%E7%B3%BB%E7%B5%B1%E8%82%A1%E5%83%B9%E9%80%B1%E4%B8%89%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-ai%E8%88%87%E8%B3%87%E5%AE%89%E9%9C%80%E6%B1%82%E6%8E%A8%E5%8D%87%E5%B8%82%E5%80%BC%E7%A0%B45300%E5%84%84%E7%BE%8E%E5%85%83-145201067.html",
+   "time": "Thu, 31 Dec 2026 14:52:01 GMT"
   },
   {
-   "title": "壽險公會理賠醫起通再擴大　保戶數位授權省紙本",
-   "link": "https://tw.stock.yahoo.com/news/%E5%A3%BD%E9%9A%AA%E5%85%AC%E6%9C%83%E7%90%86%E8%B3%A0%E9%86%AB%E8%B5%B7%E9%80%9A%E5%86%8D%E6%93%B4%E5%A4%A7-%E4%BF%9D%E6%88%B6%E6%95%B8%E4%BD%8D%E6%8E%88%E6%AC%8A%E7%9C%81%E7%B4%99%E6%9C%AC-142932293.html",
-   "time": "Wed, 30 Dec 2026 14:29:32 GMT"
+   "title": "中國12月PMI為49.5%  連續3個月處於收縮區間",
+   "link": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B12%E6%9C%88pmi%E7%82%BA49-5-%E9%80%A3%E7%BA%8C3%E5%80%8B%E6%9C%88%E8%99%95%E6%96%BC%E6%94%B6%E7%B8%AE%E5%8D%80%E9%96%93-142507594.html",
+   "time": "Thu, 31 Dec 2026 14:25:07 GMT"
   },
   {
-   "title": "中國將推行反間諜實施條例  納入利用AI無人機危害國安行為",
-   "link": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E5%B0%87%E6%8E%A8%E8%A1%8C%E5%8F%8D%E9%96%93%E8%AB%9C%E5%AF%A6%E6%96%BD%E6%A2%9D%E4%BE%8B-%E7%B4%8D%E5%85%A5%E5%88%A9%E7%94%A8ai%E7%84%A1%E4%BA%BA%E6%A9%9F%E5%8D%B1%E5%AE%B3%E5%9C%8B%E5%AE%89%E8%A1%8C%E7%82%BA-142630126.html",
-   "time": "Wed, 30 Dec 2026 14:26:30 GMT"
+   "title": "影／全球跨年重頭戲！澳洲雪梨煙火照亮夜空",
+   "link": "https://tw.news.yahoo.com/%E5%BD%B1-%E5%85%A8%E7%90%83%E8%B7%A8%E5%B9%B4%E9%87%8D%E9%A0%AD%E6%88%B2-%E6%BE%B3%E6%B4%B2%E9%9B%AA%E6%A2%A8%E7%85%99%E7%81%AB%E7%85%A7%E4%BA%AE%E5%A4%9C%E7%A9%BA-130659734.html",
+   "time": "Thu, 31 Dec 2026 14:25:01 GMT"
   },
   {
-   "title": "馬航2027年行動電源新規定　每人限帶2個禁機上使用",
-   "link": "https://tw.stock.yahoo.com/news/%E9%A6%AC%E8%88%AA2027%E5%B9%B4%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90%E6%96%B0%E8%A6%8F%E5%AE%9A-%E6%AF%8F%E4%BA%BA%E9%99%90%E5%B8%B62%E5%80%8B%E7%A6%81%E6%A9%9F%E4%B8%8A%E4%BD%BF%E7%94%A8-142627513.html",
-   "time": "Wed, 30 Dec 2026 14:26:27 GMT"
+   "title": "Google 雲端測試環境遭駭 兩款 Gemini 模型程式碼外流",
+   "link": "https://tw.stock.yahoo.com/news/google-%E9%9B%B2%E7%AB%AF%E6%B8%AC%E8%A9%A6%E7%92%B0%E5%A2%83%E9%81%AD%E9%A7%AD-%E5%85%A9%E6%AC%BE-gemini-%E6%A8%A1%E5%9E%8B%E7%A8%8B%E5%BC%8F%E7%A2%BC%E5%A4%96%E6%B5%81-142451227.html",
+   "time": "Thu, 31 Dec 2026 14:24:51 GMT"
   },
   {
-   "title": "穿山甲化身交響樂主角 北市交攜手動物園帶學童環遊世界",
-   "link": "https://tw.news.yahoo.com/%E7%A9%BF%E5%B1%B1%E7%94%B2%E5%8C%96%E8%BA%AB%E4%BA%A4%E9%9F%BF%E6%A8%82%E4%B8%BB%E8%A7%92-%E5%8C%97%E5%B8%82%E4%BA%A4%E6%94%9C%E6%89%8B%E5%8B%95%E7%89%A9%E5%9C%92%E5%B8%B6%E5%AD%B8%E7%AB%A5%E7%92%B0%E9%81%8A%E4%B8%96%E7%95%8C-142442899.html",
-   "time": "Wed, 30 Dec 2026 14:24:42 GMT"
+   "title": "台積電海外擴廠掀「空洞化」爭議 年資本支出逾600億美元破除疑慮",
+   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B5%B7%E5%A4%96%E6%93%B4%E5%BB%A0%E6%8E%80-%E7%A9%BA%E6%B4%9E%E5%8C%96-%E7%88%AD%E8%AD%B0-%E5%B9%B4%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA%E9%80%BE600%E5%84%84%E7%BE%8E%E5%85%83%E7%A0%B4%E9%99%A4%E7%96%91%E6%85%AE-142221294.html",
+   "time": "Thu, 31 Dec 2026 14:22:21 GMT"
   },
   {
-   "title": "12/30今彩539頭獎狂開2注",
-   "link": "https://tw.news.yahoo.com/12-30%E4%BB%8A%E5%BD%A9539%E9%A0%AD%E7%8D%8E%E7%8B%82%E9%96%8B2%E6%B3%A8-142246315.html",
-   "time": "Wed, 30 Dec 2026 14:22:46 GMT"
+   "title": "綠美迪確立分工 薩姆·萊克專注操刀《心靈殺手》世界觀專案",
+   "link": "https://tw.stock.yahoo.com/news/%E7%B6%A0%E7%BE%8E%E8%BF%AA%E7%A2%BA%E7%AB%8B%E5%88%86%E5%B7%A5-%E8%96%A9%E5%A7%86-%E8%90%8A%E5%85%8B%E5%B0%88%E6%B3%A8%E6%93%8D%E5%88%80-%E5%BF%83%E9%9D%88%E6%AE%BA%E6%89%8B-%E4%B8%96%E7%95%8C%E8%A7%80%E5%B0%88%E6%A1%88-142003098.html",
+   "time": "Thu, 31 Dec 2026 14:20:03 GMT"
   },
   {
-   "title": "台股築底反彈持續？封關行情這邊看",
-   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%AF%89%E5%BA%95%E5%8F%8D%E5%BD%88%E6%8C%81%E7%BA%8C-%E5%B0%81%E9%97%9C%E8%A1%8C%E6%83%85%E9%80%99%E9%82%8A%E7%9C%8B-140703288.html",
-   "time": "Wed, 30 Dec 2026 14:07:03 GMT"
+   "title": "數發部MyData平台洩個資近46萬戶！律師喊可依法求償 受害者自救方法曝",
+   "link": "https://tw.stock.yahoo.com/news/%E6%95%B8%E7%99%BC%E9%83%A8mydata%E5%B9%B3%E5%8F%B0%E6%B4%A9%E5%80%8B%E8%B3%87%E8%BF%9146%E8%90%AC%E6%88%B6-%E5%BE%8B%E5%B8%AB%E5%96%8A%E5%8F%AF%E4%BE%9D%E6%B3%95%E6%B1%82%E5%84%9F-%E5%8F%97%E5%AE%B3%E8%80%85%E8%87%AA%E6%95%91%E6%96%B9%E6%B3%95%E6%9B%9D-141920464.html",
+   "time": "Thu, 31 Dec 2026 14:19:20 GMT"
   },
   {
-   "title": "遇失效連結竟繞道越權 研究：65%情境引發AI Agent連鎖崩潰",
-   "link": "https://tw.stock.yahoo.com/news/%E9%81%87%E5%A4%B1%E6%95%88%E9%80%A3%E7%B5%90%E7%AB%9F%E7%B9%9E%E9%81%93%E8%B6%8A%E6%AC%8A-%E7%A0%94%E7%A9%B6-65-%E6%83%85%E5%A2%83%E5%BC%95%E7%99%BCai-agent%E9%80%A3%E9%8E%96%E5%B4%A9%E6%BD%B0-140642697.html",
-   "time": "Wed, 30 Dec 2026 14:06:42 GMT"
+   "title": "全球外匯儲備佔比創歷史新低 美元仍靠民間買盤守住霸權",
+   "link": "https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83%E5%A4%96%E5%8C%AF%E5%84%B2%E5%82%99%E4%BD%94%E6%AF%94%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E4%BD%8E-%E7%BE%8E%E5%85%83%E4%BB%8D%E9%9D%A0%E6%B0%91%E9%96%93%E8%B2%B7%E7%9B%A4%E5%AE%88%E4%BD%8F%E9%9C%B8%E6%AC%8A-141216700.html",
+   "time": "Thu, 31 Dec 2026 14:12:16 GMT"
   },
   {
-   "title": "【公告】沅聖董事會決議通過新任副總經理任命案",
-   "link": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E6%B2%85%E8%81%96%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E9%80%9A%E9%81%8E%E6%96%B0%E4%BB%BB%E5%89%AF%E7%B8%BD%E7%B6%93%E7%90%86%E4%BB%BB%E5%91%BD%E6%A1%88-140623720.html",
-   "time": "Wed, 30 Dec 2026 14:06:23 GMT"
+   "title": "從2027飛回2026 全球至少37航班含台北飛舊金山",
+   "link": "https://tw.news.yahoo.com/%E5%BE%9E2027%E9%A3%9B%E5%9B%9E2026-%E5%85%A8%E7%90%83%E8%87%B3%E5%B0%9137%E8%88%AA%E7%8F%AD%E5%90%AB%E5%8F%B0%E5%8C%97%E9%A3%9B%E8%88%8A%E9%87%91%E5%B1%B1-140948495.html",
+   "time": "Thu, 31 Dec 2026 14:09:48 GMT"
   },
   {
-   "title": "【公告】亞都麗緻代子公司麗緻管理顧問股份有限公司公告發生疑似會員個資外洩事件",
-   "link": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%BA%9E%E9%83%BD%E9%BA%97%E7%B7%BB%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E9%BA%97%E7%B7%BB%E7%AE%A1%E7%90%86%E9%A1%A7%E5%95%8F%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E7%99%BC%E7%94%9F%E7%96%91%E4%BC%BC%E6%9C%83%E5%93%A1%E5%80%8B%E8%B3%87%E5%A4%96%E6%B4%A9%E4%BA%8B%E4%BB%B6-140521707.html",
-   "time": "Wed, 30 Dec 2026 14:05:21 GMT"
+   "title": "八成企業因資安疑慮卡關 AI 代理權限過大成防護漏洞",
+   "link": "https://tw.stock.yahoo.com/news/%E5%85%AB%E6%88%90%E4%BC%81%E6%A5%AD%E5%9B%A0%E8%B3%87%E5%AE%89%E7%96%91%E6%85%AE%E5%8D%A1%E9%97%9C-ai-%E4%BB%A3%E7%90%86%E6%AC%8A%E9%99%90%E9%81%8E%E5%A4%A7%E6%88%90%E9%98%B2%E8%AD%B7%E6%BC%8F%E6%B4%9E-140449420.html",
+   "time": "Thu, 31 Dec 2026 14:04:49 GMT"
   },
   {
-   "title": "以媒：尼坦雅胡拒搬離官邸 艾森科特被迫棲身飯店",
-   "link": "https://tw.news.yahoo.com/%E4%BB%A5%E5%AA%92-%E5%B0%BC%E5%9D%A6%E9%9B%85%E8%83%A1%E6%8B%92%E6%90%AC%E9%9B%A2%E5%AE%98%E9%82%B8-%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E8%A2%AB%E8%BF%AB%E6%A3%B2%E8%BA%AB%E9%A3%AF%E5%BA%97-135829704.html",
-   "time": "Wed, 30 Dec 2026 13:58:29 GMT"
+   "title": "好萊塢掀遊戲改編熱潮 逾42部影視作品籌備中進逼億元預算",
+   "link": "https://tw.stock.yahoo.com/news/%E5%A5%BD%E8%90%8A%E5%A1%A2%E6%8E%80%E9%81%8A%E6%88%B2%E6%94%B9%E7%B7%A8%E7%86%B1%E6%BD%AE-%E9%80%BE42%E9%83%A8%E5%BD%B1%E8%A6%96%E4%BD%9C%E5%93%81%E7%B1%8C%E5%82%99%E4%B8%AD%E9%80%B2%E9%80%BC%E5%84%84%E5%85%83%E9%A0%90%E7%AE%97-135952948.html",
+   "time": "Thu, 31 Dec 2026 13:59:52 GMT"
   },
   {
-   "title": "馬斯克光環失靈？特斯拉上市16年只有2年收黑！今年重挫15%恐再添一筆",
-   "link": "https://tw.stock.yahoo.com/news/%E9%A6%AC%E6%96%AF%E5%85%8B%E5%85%89%E7%92%B0%E5%A4%B1%E9%9D%88-%E7%89%B9%E6%96%AF%E6%8B%89%E4%B8%8A%E5%B8%8216%E5%B9%B4%E5%8F%AA%E6%9C%892%E5%B9%B4%E6%94%B6%E9%BB%91-%E4%BB%8A%E5%B9%B4%E9%87%8D%E6%8C%AB15-%E6%81%90%E5%86%8D%E6%B7%BB-%E7%AD%86-135732623.html",
-   "time": "Wed, 30 Dec 2026 13:57:32 GMT"
+   "title": "防堵AI代理越權犯錯 資安大廠傳2.5億美元收購PlainID",
+   "link": "https://tw.stock.yahoo.com/news/%E9%98%B2%E5%A0%B5ai%E4%BB%A3%E7%90%86%E8%B6%8A%E6%AC%8A%E7%8A%AF%E9%8C%AF-%E8%B3%87%E5%AE%89%E5%A4%A7%E5%BB%A0%E5%82%B32-5%E5%84%84%E7%BE%8E%E5%85%83%E6%94%B6%E8%B3%BCplainid-135930557.html",
+   "time": "Thu, 31 Dec 2026 13:59:30 GMT"
   }
  ]
 }
